@@ -1,0 +1,91 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/background"
+    android:padding="16dp">
+
+    <ImageView
+        android:layout_width="147dp"
+        android:layout_height="149dp"
+        android:src="@drawable/ic_profile" />
+    <EditText
+        android:id="@+id/username_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:hint="Username"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        android:textSize="20sp"
+        android:background="@drawable/rounded_corner"
+        android:padding="18dp"
+        android:inputType="text" />
+    <EditText
+        android:id="@+id/password_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Password"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        android:textSize="20sp"
+        android:background="@drawable/rounded_corner"
+        android:padding="18dp"
+        android:inputType="textPassword" />
+    <Button
+        android:id="@+id/loginBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:background="@drawable/rounded_corner"
+        android:backgroundTint="@color/primary_dark"
+        android:textSize="20dp"
+        android:textAllCaps="true"
+        android:textAlignment="center"
+        android:padding="18dp"
+        android:layout_marginTop="32dp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary" />
+    <Button
+        android:id="@+id/regisBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Register"
+        android:background="@drawable/rounded_corner"
+        android:backgroundTint="@color/primary_dark"
+        android:textSize="20dp"
+        android:textAllCaps="true"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:padding="9dp"
+        android:layout_marginTop="25dp"
+        android:textColor="@color/text_primary" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Social Login"
+        android:textSize="18dp"
+        android:textColor="@color/white"
+        android:layout_marginTop="32dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="1dp"
+        android:gravity="center">
+        <ImageView
+            android:id="@+id/facebook_btn"
+            android:layout_width="85dp"
+            android:layout_height="85dp"
+            android:layout_margin="16dp"
+            android:src="@drawable/facebook" />
+        <ImageView
+            android:id="@+id/likedin_btn"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_margin="16dp"
+            android:src="@drawable/linkedin" />
+    </LinearLayout>
+</LinearLayout>

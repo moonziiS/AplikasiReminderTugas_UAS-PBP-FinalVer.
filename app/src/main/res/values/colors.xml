@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary (Teal) -->
+    <color name="primary">#6FB1AA</color>
+    <color name="primary_dark">#4F8F89</color>
+    <color name="primary_light">#9FD0CB</color>
+
+    <!-- Secondary (Purple) -->
+    <color name="secondary">#7A76A8</color>
+    <color name="secondary_dark">#5E5A8A</color>
+    <color name="secondary_light">#A6A3C7</color>
+
+    <!-- Highlight -->
+    <color name="accent">#F2F7F6</color>
+    <color name="background">#0F1115</color>
+    <color name="surface">#1A1D22</color>
+
+    <!-- Text -->
+    <color name="text_primary">#E8F1F0</color>
+    <color name="text_secondary">#AAB5B3</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    <color name="error">#F44336</color>
+</resources>

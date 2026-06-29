@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Deadline+</string>
+    <string name="nama_mahasiswa">Nama Mahasiswa</string>
+    <string name="app_description">Aplikasi Reminder Tugas Kampus</string>
+    <string name="profile_picture">Foto Profil</string>
+    <string name="task_empty">Belum ada tugas. Klik + untuk menambah.</string>
+</resources>
